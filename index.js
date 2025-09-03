@@ -36,5 +36,9 @@ function generateMessage() {
     return `Terrible advice : You should ${part1} ${part2}. ${part3}`
 }
 
+document.getElementById("generate").addEventListener("click", () => {
+    document.getElementById("output").textContent = generateMessage();
+});
+
 // Print the message when the program runs
 console.log(generateMessage());
