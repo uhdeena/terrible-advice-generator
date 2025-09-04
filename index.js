@@ -18,7 +18,7 @@ const bonuses = [
     "Trust me, I read it on the internet.",
     "It'll probably be fine.",
     "It worked for my cousin's friend's dad's wife once.",
-    "doctors hate this one simple trick.",
+    "My mom told me it would be fine.",
     "If it fails, just blame the dog."
 ];
 
